@@ -14,6 +14,7 @@ This is an ongoing project, will be adding more stuff in the future
     - This makes backspace acts like backspace and not delete. Claude wanted me to use CTRL+H, not acceptable! 
 - keyfix - same thing as the other one, except for this is for Putty on Windows.
     - You dont really need it if using windows terminal.
+- Included: python getEfi.py. Its a small server you can run to get and serve files to those two binaries above. Instructions in the file itself. 
 
 
 ## I also have a SSH server for UEFI shell
